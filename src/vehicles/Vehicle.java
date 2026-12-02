@@ -1,3 +1,5 @@
+package vehicles;
+
 public abstract class Vehicle {
    String brand;
    String model;
@@ -8,7 +10,7 @@ public abstract class Vehicle {
       this.model = model;
       this.year = year;
       }
-      void displayInfo() {
+      public void displayInfo() {
       System.out.println("Brand: " + brand + "\nModel: " + model + "\nYear: " + year);   
    }
       public abstract void moveForward();

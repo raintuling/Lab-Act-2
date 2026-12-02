@@ -1,3 +1,13 @@
+package app;
+
+import vehicles.Vehicle;
+import vehicles.Truck;
+import vehicles.Car;
+import vehicles.Motorcycle;
+import contracts.Serviceable;
+import devices.Printer;
+
+
 public class Main {
    public static void printDetails(Vehicle vehicle) {
    vehicle.displayInfo();
